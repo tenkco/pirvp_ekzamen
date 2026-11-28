@@ -1,0 +1,1731 @@
+[24-11-2026 04:16:36] error.log: файл был пересоздан (отсутствовал, возможно удалён через SSH/SFTP).
+[Tue Nov 24 04:16:38 2026] PHP 8.3.31 Development Server (http://0.0.0.0:8080) started
+2026-11-24 04:18:35 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:81
+2026-11-24 04:18:35 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:18:35 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '57824'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PHP_SELF' => '/index.php'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'REQUEST_TIME_FLOAT' => 1795493915.5793
+    'REQUEST_TIME' => 1795493915
+    'argv' => []
+    'argc' => 0
+]
+2026-11-24 04:18:39 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:81
+2026-11-24 04:18:39 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:18:39 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '44630'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PHP_SELF' => '/index.php'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795493919.1071
+    'REQUEST_TIME' => 1795493919
+    'argv' => []
+    'argc' => 0
+]
+2026-11-24 04:18:48 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:81
+2026-11-24 04:18:48 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:18:48 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '42632'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii'
+    'PHP_SELF' => '/index.php/gii'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795493928.854
+    'REQUEST_TIME' => 1795493928
+    'argv' => []
+    'argc' => 0
+]
+2026-11-24 04:18:53 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:81
+2026-11-24 04:18:53 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:18:53 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '42734'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii'
+    'PHP_SELF' => '/index.php/gii'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795493933.6585
+    'REQUEST_TIME' => 1795493933
+    'argv' => []
+    'argc' => 0
+]
+2026-11-24 04:30:57 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:30:57 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:30:57 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '46570'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii'
+    'PHP_SELF' => '/index.php/gii'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795494657.5518
+    'REQUEST_TIME' => 1795494657
+    'argv' => []
+    'argc' => 0
+]
+2026-11-24 04:31:04 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:31:04 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:31:04 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'model'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '55124'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/model'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/model'
+    'PHP_SELF' => '/index.php/gii/model'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795494664.7725
+    'REQUEST_TIME' => 1795494664
+    'argv' => []
+    'argc' => 0
+]
+2026-11-24 04:31:12 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:31:12 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'model'
+    'name' => 'GenerateClassName'
+]
+
+$_POST = [
+    '_csrf' => '7UV0A986n-JwP0GaINHFyK_B9rMFqnPf_GucsyW5qFGMdQZt6HnGoB0HIvtmuo7x1vanhVreNoW2M-_1a9zRJw=='
+    'Generator' => [
+        'db' => 'db'
+        'useTablePrefix' => '0'
+        'useSchemaName' => '1'
+        'tableName' => 'User'
+        'standardizeCapitals' => '0'
+        'singularize' => '0'
+        'modelClass' => ''
+        'ns' => 'app\\models'
+        'baseClass' => 'yii\\db\\ActiveRecord'
+        'generateRelations' => 'all'
+        'generateJunctionRelationMode' => 'table'
+        'generateRelationsFromCurrentSchema' => '1'
+        'generateRelationNameFromDestinationTable' => '0'
+        'useClassConstant' => '1'
+        'generateLabelsFromComments' => '0'
+        'generateQuery' => '0'
+        'queryNs' => 'app\\models'
+        'queryBaseClass' => 'yii\\db\\ActiveQuery'
+        'enableI18N' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '53358'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/default/action?id=model&name=GenerateClassName'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/default/action'
+    'PHP_SELF' => '/index.php/gii/default/action'
+    'QUERY_STRING' => 'id=model&name=GenerateClassName'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '992'
+    'HTTP_CONTENT_LENGTH' => '992'
+    'HTTP_X_CSRF_TOKEN' => '7UV0A986n-JwP0GaINHFyK_B9rMFqnPf_GucsyW5qFGMdQZt6HnGoB0HIvtmuo7x1vanhVreNoW2M-_1a9zRJw=='
+    'HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => '*/*'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded; charset=UTF-8'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded; charset=UTF-8'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/model'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795494672.2458
+    'REQUEST_TIME' => 1795494672
+    'argv' => [
+        0 => 'id=model&name=GenerateClassName'
+    ]
+    'argc' => 1
+]
+2026-11-24 04:31:21 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:31:21 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:31:21 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'model'
+]
+
+$_POST = [
+    '_csrf' => '7UV0A986n-JwP0GaINHFyK_B9rMFqnPf_GucsyW5qFGMdQZt6HnGoB0HIvtmuo7x1vanhVreNoW2M-_1a9zRJw=='
+    'Generator' => [
+        'db' => 'db'
+        'useTablePrefix' => '0'
+        'useSchemaName' => '1'
+        'tableName' => 'User'
+        'standardizeCapitals' => '0'
+        'singularize' => '0'
+        'modelClass' => 'User'
+        'ns' => 'app\\models'
+        'baseClass' => 'yii\\db\\ActiveRecord'
+        'generateRelations' => 'all'
+        'generateJunctionRelationMode' => 'table'
+        'generateRelationsFromCurrentSchema' => '1'
+        'generateRelationNameFromDestinationTable' => '0'
+        'useClassConstant' => '1'
+        'generateLabelsFromComments' => '0'
+        'generateQuery' => '0'
+        'queryNs' => 'app\\models'
+        'queryBaseClass' => 'yii\\db\\ActiveQuery'
+        'enableI18N' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+    'preview' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '35756'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/model'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/model'
+    'PHP_SELF' => '/index.php/gii/model'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '1005'
+    'HTTP_CONTENT_LENGTH' => '1005'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/model'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795494681.7943
+    'REQUEST_TIME' => 1795494681
+    'argv' => []
+    'argc' => 0
+]
+2026-11-24 04:31:38 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:31:38 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:31:38 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'model'
+]
+
+$_POST = [
+    '_csrf' => 'dpXL41xWRm9u2DdzIYRVDxCoRz10nylCMEqLRD4HJAgXpbmNaxUfLQPgVBJn7x42aZ8WCyvrbBh6EvgCcGJdfg=='
+    'Generator' => [
+        'db' => 'db'
+        'useTablePrefix' => '0'
+        'useSchemaName' => '1'
+        'tableName' => 'User'
+        'standardizeCapitals' => '0'
+        'singularize' => '0'
+        'modelClass' => 'User'
+        'ns' => 'app\\models'
+        'baseClass' => 'yii\\db\\ActiveRecord'
+        'generateRelations' => 'all'
+        'generateJunctionRelationMode' => 'table'
+        'generateRelationsFromCurrentSchema' => '1'
+        'generateRelationNameFromDestinationTable' => '0'
+        'useClassConstant' => '1'
+        'generateLabelsFromComments' => '0'
+        'generateQuery' => '0'
+        'queryNs' => 'app\\models'
+        'queryBaseClass' => 'yii\\db\\ActiveQuery'
+        'enableI18N' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+    'answers' => [
+        '188ce6c6e693d28f3c2dc173ec0b8f09' => '1'
+    ]
+    'generate' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '55206'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/model'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/model'
+    'PHP_SELF' => '/index.php/gii/model'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '1054'
+    'HTTP_CONTENT_LENGTH' => '1054'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/model'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795494698.0409
+    'REQUEST_TIME' => 1795494698
+    'argv' => []
+    'argc' => 0
+]
+2026-11-24 04:32:03 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:32:03 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:32:03 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'model'
+]
+
+$_POST = [
+    '_csrf' => 'euIM4_yQrWgFHTmWgb-IQHyUNSC3_vFk3TxoLi1O9BUb0n6Ny9P0KmglWvfH1MN5BaNkFuiKtD6XZBtoYyuNYw=='
+    'Generator' => [
+        'db' => 'db'
+        'useTablePrefix' => '0'
+        'useSchemaName' => '1'
+        'tableName' => 'User'
+        'standardizeCapitals' => '0'
+        'singularize' => '0'
+        'modelClass' => 'User'
+        'ns' => 'app\\models'
+        'baseClass' => 'yii\\db\\ActiveRecord'
+        'generateRelations' => 'all'
+        'generateJunctionRelationMode' => 'table'
+        'generateRelationsFromCurrentSchema' => '1'
+        'generateRelationNameFromDestinationTable' => '0'
+        'useClassConstant' => '1'
+        'generateLabelsFromComments' => '0'
+        'generateQuery' => '0'
+        'queryNs' => 'app\\models'
+        'queryBaseClass' => 'yii\\db\\ActiveQuery'
+        'enableI18N' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+    'preview' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '52306'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/model'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/model'
+    'PHP_SELF' => '/index.php/gii/model'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '1005'
+    'HTTP_CONTENT_LENGTH' => '1005'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/model'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795494723.8244
+    'REQUEST_TIME' => 1795494723
+    'argv' => []
+    'argc' => 0
+]
+2026-11-24 04:42:37 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:42:37 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-24 04:42:37 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'controller'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '60248'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/controller'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/controller'
+    'PHP_SELF' => '/index.php/gii/controller'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.224'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.224'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/model'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=11178875dafc99c5e5b6b986d134465c099ffd74e6955ba4574211bd618b6fa3a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22a0rn7CYBm8caFkK9y7Q6_tEZJXsFNeyv%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795495357.8753
+    'REQUEST_TIME' => 1795495357
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 02:43:01 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:81
+2026-11-28 02:43:01 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:43:01 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '40008'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PHP_SELF' => '/index.php'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'REQUEST_TIME_FLOAT' => 1795833781.1252
+    'REQUEST_TIME' => 1795833781
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 02:48:31 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:81
+2026-11-28 02:48:31 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:48:31 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '49900'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PHP_SELF' => '/index.php'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795834111.4479
+    'REQUEST_TIME' => 1795834111
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 02:53:23 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:53:23 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:53:23 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '34214'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii'
+    'PHP_SELF' => '/index.php/gii'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795834403.7976
+    'REQUEST_TIME' => 1795834403
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 02:53:26 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:53:26 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:53:26 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'crud'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '34272'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/crud'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/crud'
+    'PHP_SELF' => '/index.php/gii/crud'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795834406.4342
+    'REQUEST_TIME' => 1795834406
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 02:54:46 [172.30.0.41][-][-][error][ParseError] ParseError: syntax error, unexpected token "}", expecting ";" in /workspace/models/User.php:106
+Stack trace:
+#0 [internal function]: yii\BaseYii::autoload('app\\models\\User')
+#1 /workspace/vendor/yiisoft/yii2-gii/src/Generator.php(359): class_exists('app\\models\\User')
+#2 /workspace/vendor/yiisoft/yii2/validators/InlineValidator.php(77): yii\gii\Generator->validateClass('modelClass', Array, Object(yii\validators\InlineValidator), 'app\\models\\User')
+#3 /workspace/vendor/yiisoft/yii2/validators/Validator.php(260): yii\validators\InlineValidator->validateAttribute(Object(yii\gii\generators\crud\Generator), 'modelClass')
+#4 /workspace/vendor/yiisoft/yii2/base/Model.php(384): yii\validators\Validator->validateAttributes(Object(yii\gii\generators\crud\Generator), Array)
+#5 /workspace/vendor/yiisoft/yii2-gii/src/controllers/DefaultController.php(59): yii\base\Model->validate()
+#6 [internal function]: yii\gii\controllers\DefaultController->actionView('crud')
+#7 /workspace/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array(Array, Array)
+#8 /workspace/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#9 /workspace/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction('view', Array)
+#10 /workspace/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction('gii/default/vie...', Array)
+#11 /workspace/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#12 /workspace/web/index.php(19): yii\base\Application->run()
+#13 {main}
+2026-11-28 02:54:47 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:54:47 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:54:46 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'crud'
+]
+
+$_POST = [
+    '_csrf' => 'u11bAWIA_VHfv-lvlgvp85GYNvKJC3UNKrbJ912b5UX-ZQ55BDeMPe7c0Bi7eaqSoa5VsM1ZKiB72_mHGKLcdg=='
+    'Generator' => [
+        'modelClass' => 'app\\models\\User'
+        'searchModelClass' => ''
+        'controllerClass' => 'app\\controllers\\UserController'
+        'viewPath' => ''
+        'baseControllerClass' => 'yii\\web\\Controller'
+        'indexWidgetType' => 'grid'
+        'enableI18N' => '0'
+        'enablePjax' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+    'preview' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '49442'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/crud'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/crud'
+    'PHP_SELF' => '/index.php/gii/crud'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '494'
+    'HTTP_CONTENT_LENGTH' => '494'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/crud'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795834486.9838
+    'REQUEST_TIME' => 1795834486
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 02:58:14 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:81
+2026-11-28 02:58:14 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:58:14 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '43584'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PHP_SELF' => '/index.php'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795834694.4777
+    'REQUEST_TIME' => 1795834694
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 02:58:18 [172.30.0.41][-][-][error][ParseError] ParseError: syntax error, unexpected token "public", expecting end of file in /workspace/models/LoginForm.php:31
+Stack trace:
+#0 /workspace/controllers/SiteController.php(95): yii\BaseYii::autoload('app\\models\\Logi...')
+#1 [internal function]: app\controllers\SiteController->actionLogin()
+#2 /workspace/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array(Array, Array)
+#3 /workspace/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#4 /workspace/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction('login', Array)
+#5 /workspace/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction('site/login', Array)
+#6 /workspace/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#7 /workspace/web/index.php(19): yii\base\Application->run()
+#8 {main}
+2026-11-28 02:58:18 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:58:18 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 02:58:18 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '39278'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/site/login'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/site/login'
+    'PHP_SELF' => '/index.php/site/login'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795834698.7828
+    'REQUEST_TIME' => 1795834698
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:00:32 [172.30.0.41][-][-][error][ParseError] ParseError: syntax error, unexpected token "public", expecting end of file in /workspace/models/LoginForm.php:31
+Stack trace:
+#0 /workspace/controllers/SiteController.php(95): yii\BaseYii::autoload('app\\models\\Logi...')
+#1 [internal function]: app\controllers\SiteController->actionLogin()
+#2 /workspace/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array(Array, Array)
+#3 /workspace/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#4 /workspace/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction('login', Array)
+#5 /workspace/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction('site/login', Array)
+#6 /workspace/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#7 /workspace/web/index.php(19): yii\base\Application->run()
+#8 {main}
+2026-11-28 03:00:32 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:00:32 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:00:32 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '46170'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/site/login'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/site/login'
+    'PHP_SELF' => '/index.php/site/login'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795834832.3412
+    'REQUEST_TIME' => 1795834832
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:04:34 [172.30.0.41][-][-][error][ParseError] ParseError: syntax error, unexpected token "public", expecting end of file in /workspace/models/LoginForm.php:31
+Stack trace:
+#0 /workspace/controllers/SiteController.php(95): yii\BaseYii::autoload('app\\models\\Logi...')
+#1 [internal function]: app\controllers\SiteController->actionLogin()
+#2 /workspace/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array(Array, Array)
+#3 /workspace/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#4 /workspace/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction('login', Array)
+#5 /workspace/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction('site/login', Array)
+#6 /workspace/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#7 /workspace/web/index.php(19): yii\base\Application->run()
+#8 {main}
+2026-11-28 03:04:34 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:04:34 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:04:34 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '54026'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/site/login'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/site/login'
+    'PHP_SELF' => '/index.php/site/login'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835074.7213
+    'REQUEST_TIME' => 1795835074
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:06:50 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:103
+2026-11-28 03:06:50 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:06:50 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '41066'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/site/login'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/site/login'
+    'PHP_SELF' => '/index.php/site/login'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835210.6816
+    'REQUEST_TIME' => 1795835210
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:09:19 [172.30.0.41][-][-][error][ParseError] ParseError: syntax error, unexpected token "}", expecting ";" in /workspace/models/User.php:106
+Stack trace:
+#0 [internal function]: yii\BaseYii::autoload('app\\models\\User')
+#1 /workspace/vendor/yiisoft/yii2-gii/src/Generator.php(359): class_exists('app\\models\\User')
+#2 /workspace/vendor/yiisoft/yii2/validators/InlineValidator.php(77): yii\gii\Generator->validateClass('modelClass', Array, Object(yii\validators\InlineValidator), 'app\\models\\User')
+#3 /workspace/vendor/yiisoft/yii2/validators/Validator.php(260): yii\validators\InlineValidator->validateAttribute(Object(yii\gii\generators\crud\Generator), 'modelClass')
+#4 /workspace/vendor/yiisoft/yii2/base/Model.php(384): yii\validators\Validator->validateAttributes(Object(yii\gii\generators\crud\Generator), Array)
+#5 /workspace/vendor/yiisoft/yii2-gii/src/controllers/DefaultController.php(59): yii\base\Model->validate()
+#6 [internal function]: yii\gii\controllers\DefaultController->actionView('crud')
+#7 /workspace/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array(Array, Array)
+#8 /workspace/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#9 /workspace/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction('view', Array)
+#10 /workspace/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction('gii/default/vie...', Array)
+#11 /workspace/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#12 /workspace/web/index.php(19): yii\base\Application->run()
+#13 {main}
+2026-11-28 03:09:19 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:09:19 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:09:19 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'crud'
+]
+
+$_POST = [
+    '_csrf' => 'u11bAWIA_VHfv-lvlgvp85GYNvKJC3UNKrbJ912b5UX-ZQ55BDeMPe7c0Bi7eaqSoa5VsM1ZKiB72_mHGKLcdg=='
+    'Generator' => [
+        'modelClass' => 'app\\models\\User'
+        'searchModelClass' => ''
+        'controllerClass' => 'app\\controllers\\UserController'
+        'viewPath' => ''
+        'baseControllerClass' => 'yii\\web\\Controller'
+        'indexWidgetType' => 'grid'
+        'enableI18N' => '0'
+        'enablePjax' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+    'preview' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '36958'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/crud'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/crud'
+    'PHP_SELF' => '/index.php/gii/crud'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '494'
+    'HTTP_CONTENT_LENGTH' => '494'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/crud'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835359.0318
+    'REQUEST_TIME' => 1795835359
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:13:48 [172.30.0.41][-][-][error][ParseError] ParseError: syntax error, unexpected identifier "parent" in /workspace/models/User.php:110
+Stack trace:
+#0 [internal function]: yii\BaseYii::autoload('app\\models\\User')
+#1 /workspace/vendor/yiisoft/yii2-gii/src/Generator.php(359): class_exists('app\\models\\User')
+#2 /workspace/vendor/yiisoft/yii2/validators/InlineValidator.php(77): yii\gii\Generator->validateClass('modelClass', Array, Object(yii\validators\InlineValidator), 'app\\models\\User')
+#3 /workspace/vendor/yiisoft/yii2/validators/Validator.php(260): yii\validators\InlineValidator->validateAttribute(Object(yii\gii\generators\crud\Generator), 'modelClass')
+#4 /workspace/vendor/yiisoft/yii2/base/Model.php(384): yii\validators\Validator->validateAttributes(Object(yii\gii\generators\crud\Generator), Array)
+#5 /workspace/vendor/yiisoft/yii2-gii/src/controllers/DefaultController.php(59): yii\base\Model->validate()
+#6 [internal function]: yii\gii\controllers\DefaultController->actionView('crud')
+#7 /workspace/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array(Array, Array)
+#8 /workspace/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#9 /workspace/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction('view', Array)
+#10 /workspace/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction('gii/default/vie...', Array)
+#11 /workspace/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#12 /workspace/web/index.php(19): yii\base\Application->run()
+#13 {main}
+2026-11-28 03:13:48 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:13:48 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:13:48 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'crud'
+]
+
+$_POST = [
+    '_csrf' => 'u11bAWIA_VHfv-lvlgvp85GYNvKJC3UNKrbJ912b5UX-ZQ55BDeMPe7c0Bi7eaqSoa5VsM1ZKiB72_mHGKLcdg=='
+    'Generator' => [
+        'modelClass' => 'app\\models\\User'
+        'searchModelClass' => ''
+        'controllerClass' => 'app\\controllers\\UserController'
+        'viewPath' => ''
+        'baseControllerClass' => 'yii\\web\\Controller'
+        'indexWidgetType' => 'grid'
+        'enableI18N' => '0'
+        'enablePjax' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+    'preview' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '57080'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/crud'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/crud'
+    'PHP_SELF' => '/index.php/gii/crud'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '494'
+    'HTTP_CONTENT_LENGTH' => '494'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/crud'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835628.4035
+    'REQUEST_TIME' => 1795835628
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:14:02 [172.30.0.41][-][-][error][ParseError] ParseError: syntax error, unexpected identifier "parent" in /workspace/models/User.php:110
+Stack trace:
+#0 [internal function]: yii\BaseYii::autoload('app\\models\\User')
+#1 /workspace/vendor/yiisoft/yii2-gii/src/Generator.php(359): class_exists('app\\models\\User')
+#2 /workspace/vendor/yiisoft/yii2/validators/InlineValidator.php(77): yii\gii\Generator->validateClass('modelClass', Array, Object(yii\validators\InlineValidator), 'app\\models\\User')
+#3 /workspace/vendor/yiisoft/yii2/validators/Validator.php(260): yii\validators\InlineValidator->validateAttribute(Object(yii\gii\generators\crud\Generator), 'modelClass')
+#4 /workspace/vendor/yiisoft/yii2/base/Model.php(384): yii\validators\Validator->validateAttributes(Object(yii\gii\generators\crud\Generator), Array)
+#5 /workspace/vendor/yiisoft/yii2-gii/src/controllers/DefaultController.php(59): yii\base\Model->validate()
+#6 [internal function]: yii\gii\controllers\DefaultController->actionView('crud')
+#7 /workspace/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array(Array, Array)
+#8 /workspace/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#9 /workspace/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction('view', Array)
+#10 /workspace/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction('gii/default/vie...', Array)
+#11 /workspace/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#12 /workspace/web/index.php(19): yii\base\Application->run()
+#13 {main}
+2026-11-28 03:14:02 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:14:02 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:14:02 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'crud'
+]
+
+$_POST = [
+    '_csrf' => 'u11bAWIA_VHfv-lvlgvp85GYNvKJC3UNKrbJ912b5UX-ZQ55BDeMPe7c0Bi7eaqSoa5VsM1ZKiB72_mHGKLcdg=='
+    'Generator' => [
+        'modelClass' => 'app\\models\\User'
+        'searchModelClass' => ''
+        'controllerClass' => 'app\\controllers\\UserController'
+        'viewPath' => ''
+        'baseControllerClass' => 'yii\\web\\Controller'
+        'indexWidgetType' => 'grid'
+        'enableI18N' => '0'
+        'enablePjax' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+    'preview' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '45760'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/crud'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/crud'
+    'PHP_SELF' => '/index.php/gii/crud'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '494'
+    'HTTP_CONTENT_LENGTH' => '494'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/crud'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835642.9524
+    'REQUEST_TIME' => 1795835642
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:14:09 [172.30.0.41][-][-][error][ParseError] ParseError: syntax error, unexpected identifier "parent" in /workspace/models/User.php:110
+Stack trace:
+#0 [internal function]: yii\BaseYii::autoload('app\\models\\User')
+#1 /workspace/vendor/yiisoft/yii2-gii/src/Generator.php(359): class_exists('app\\models\\User')
+#2 /workspace/vendor/yiisoft/yii2/validators/InlineValidator.php(77): yii\gii\Generator->validateClass('modelClass', Array, Object(yii\validators\InlineValidator), 'app\\models\\User')
+#3 /workspace/vendor/yiisoft/yii2/validators/Validator.php(260): yii\validators\InlineValidator->validateAttribute(Object(yii\gii\generators\crud\Generator), 'modelClass')
+#4 /workspace/vendor/yiisoft/yii2/base/Model.php(384): yii\validators\Validator->validateAttributes(Object(yii\gii\generators\crud\Generator), Array)
+#5 /workspace/vendor/yiisoft/yii2-gii/src/controllers/DefaultController.php(59): yii\base\Model->validate()
+#6 [internal function]: yii\gii\controllers\DefaultController->actionView('crud')
+#7 /workspace/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array(Array, Array)
+#8 /workspace/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#9 /workspace/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction('view', Array)
+#10 /workspace/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction('gii/default/vie...', Array)
+#11 /workspace/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#12 /workspace/web/index.php(19): yii\base\Application->run()
+#13 {main}
+2026-11-28 03:14:09 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:14:09 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:14:09 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'crud'
+]
+
+$_POST = [
+    '_csrf' => 'u11bAWIA_VHfv-lvlgvp85GYNvKJC3UNKrbJ912b5UX-ZQ55BDeMPe7c0Bi7eaqSoa5VsM1ZKiB72_mHGKLcdg=='
+    'Generator' => [
+        'modelClass' => 'app\\models\\User'
+        'searchModelClass' => ''
+        'controllerClass' => 'app\\controllers\\UserController'
+        'viewPath' => ''
+        'baseControllerClass' => 'yii\\web\\Controller'
+        'indexWidgetType' => 'grid'
+        'enableI18N' => '0'
+        'enablePjax' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+    'preview' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '60410'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/crud'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/crud'
+    'PHP_SELF' => '/index.php/gii/crud'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '494'
+    'HTTP_CONTENT_LENGTH' => '494'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/crud'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835649.706
+    'REQUEST_TIME' => 1795835649
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:14:21 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:14:21 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:14:21 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'crud'
+]
+
+$_POST = [
+    '_csrf' => 'u11bAWIA_VHfv-lvlgvp85GYNvKJC3UNKrbJ912b5UX-ZQ55BDeMPe7c0Bi7eaqSoa5VsM1ZKiB72_mHGKLcdg=='
+    'Generator' => [
+        'modelClass' => 'app\\models\\User'
+        'searchModelClass' => ''
+        'controllerClass' => 'app\\controllers\\UserController'
+        'viewPath' => ''
+        'baseControllerClass' => 'yii\\web\\Controller'
+        'indexWidgetType' => 'grid'
+        'enableI18N' => '0'
+        'enablePjax' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+    'preview' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '53236'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/crud'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/crud'
+    'PHP_SELF' => '/index.php/gii/crud'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '494'
+    'HTTP_CONTENT_LENGTH' => '494'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/crud'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835661.1611
+    'REQUEST_TIME' => 1795835661
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:15:26 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:15:26 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:15:26 [172.30.0.41][-][-][info][application] $_GET = [
+    'id' => 'crud'
+]
+
+$_POST = [
+    '_csrf' => 'mrWjVL6qZ40ls1YIB0h5LQEws9Ai6JZZgHjmMa0utM_fjfYs2J0W4RTQb38qOjpMMQbQkma6yXTRFdZB6BeN_A=='
+    'Generator' => [
+        'modelClass' => 'app\\models\\User'
+        'searchModelClass' => ''
+        'controllerClass' => 'app\\controllers\\UserController'
+        'viewPath' => ''
+        'baseControllerClass' => 'yii\\web\\Controller'
+        'indexWidgetType' => 'grid'
+        'enableI18N' => '0'
+        'enablePjax' => '0'
+        'messageCategory' => 'app'
+        'template' => 'default'
+    ]
+    'answers' => [
+        'f6c66ea744534fb65d20b2d5960297f1' => '1'
+        'ace23a16fd7dd81007c08f0d22be8663' => '1'
+        'bc10e1670c81d2e8190cf3386a0b15d9' => '1'
+        'aa2680e48d36a54c22c4d16b29dd8da8' => '1'
+        'a08951a1e68fc6438b47e19c68ff5f56' => '1'
+        '8d5038733bfc377ab1e5702a0b21a597' => '1'
+    ]
+    'generate' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '52930'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/gii/crud'
+    'REQUEST_METHOD' => 'POST'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/gii/crud'
+    'PHP_SELF' => '/index.php/gii/crud'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'CONTENT_LENGTH' => '783'
+    'HTTP_CONTENT_LENGTH' => '783'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://i6pt7oys-m1.websrv.local'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/gii/crud'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835726.7821
+    'REQUEST_TIME' => 1795835726
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:15:38 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:103
+2026-11-28 03:15:38 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:15:38 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '46568'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/site/login'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/site/login'
+    'PHP_SELF' => '/index.php/site/login'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835738.6839
+    'REQUEST_TIME' => 1795835738
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:18:34 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:103
+2026-11-28 03:18:34 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:18:34 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '56360'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/site/login'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/site/login'
+    'PHP_SELF' => '/index.php/site/login'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835914.4421
+    'REQUEST_TIME' => 1795835914
+    'argv' => []
+    'argc' => 0
+]
+2026-11-28 03:18:35 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+    in /workspace/views/layouts/main.php:38
+    in /workspace/controllers/SiteController.php:103
+2026-11-28 03:18:35 [172.30.0.41][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 172.30.0.41
+2026-11-28 03:18:35 [172.30.0.41][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => '93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993\";}'
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => '/workspace/web'
+    'REMOTE_ADDR' => '172.30.0.41'
+    'REMOTE_PORT' => '56464'
+    'SERVER_SOFTWARE' => 'PHP/8.3.31 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => '0.0.0.0'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/site/login'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => '/workspace/web/index.php'
+    'PATH_INFO' => '/site/login'
+    'PHP_SELF' => '/index.php/site/login'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_HOST' => 'i6pt7oys-m1.websrv.local'
+    'HTTP_X_REAL_IP' => '10.30.8.122'
+    'HTTP_X_FORWARDED_FOR' => '10.30.8.122'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://i6pt7oys-m1.websrv.local/'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7'
+    'HTTP_COOKIE' => '_csrf=93bec5fac0b49f4a21db68af27f7121bdcad468d86281af67ae72ab2e7a1b51ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22E8Uxf7ql1c9w-rCa06cBDR_-Qm0pE993%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1795835915.5711
+    'REQUEST_TIME' => 1795835915
+    'argv' => []
+    'argc' => 0
+]
